@@ -1,0 +1,38 @@
+# --- .NET Specific ---
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.user
+*.suo
+*.vspscc
+*.vssscc
+.vs/
+.vscode/
+appsettings.Development.json
+# (Keep appsettings.json for structure, but ignore local dev secrets)
+
+# --- Angular Specific ---
+node_modules/
+.angular/
+dist/
+.editorconfig
+.npmrc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.angular/cache/
+
+# --- Database & OS ---
+*.db
+*.local
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# --- Identity Service Specific ---
+# If you eventually use SQLite or local certs
+*.pfx
+*.certificate

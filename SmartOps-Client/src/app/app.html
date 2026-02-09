@@ -1,0 +1,33 @@
+<div style="padding: 30px; font-family: 'Segoe UI', sans-serif;">
+  <h1 style="color: #2c3e50;">SmartOps Control Panel</h1>
+  <p style="color: #7f8c8d;">Management Interface > Identity Service</p>
+  <hr>
+
+  <div style="margin-top: 30px;">
+    <h2 style="color: #34495e;">Active Tenants</h2>
+
+    <table style="width: 100%; border-collapse: collapse; margin-top: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+      <thead style="background-color: #3498db; color: white; text-align: left;">
+        <tr>
+          <th style="padding: 15px;">Company Name</th>
+          <th style="padding: 15px;">Plan Type</th>
+          <th style="padding: 15px;">Database ID</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let t of tenants()" style="border-bottom: 1px solid #ddd;">
+          <td style="padding: 15px; font-weight: bold;">{{ t.name }}</td>
+          <td style="padding: 15px;"><span style="background: #ecf0f1; padding: 4px 8px; border-radius: 4px;">{{ t.plan
+              }}</span></td>
+          <td style="padding: 15px; font-family: monospace; color: #95a5a6;">{{ t.id }}</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div *ngIf="tenants().length === 0"
+      style="padding: 40px; text-align: center; color: #e74c3c; border: 2px dashed #eee; margin-top: 20px;">
+      <p>⚠️ <strong>No connection to API detected.</strong></p>
+      <small>Ensure your .NET Identity Service is running at <code>http://localhost:5296</code></small>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,6 @@
+@SmartOps.Services.Identity_HostAddress = http://localhost:5296
+
+GET {{SmartOps.Services.Identity_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
